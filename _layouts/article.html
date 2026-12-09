@@ -128,6 +128,9 @@ footer.end a{color:var(--ac2)}
 <!-- First-party: remembers how a reader arrived, for the inquiry form only.
      No cookie, no third party; see the file. -->
 <script src="/assets/src-fields.js" defer></script>
+{% unless page.noindex or page.robots == "noindex" or page.sitemap == false or page.redirect_to %}
+<script src="/assets/js/estate-traffic.js" defer></script>
+{% endunless %}
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -154,6 +157,6 @@ footer.end a{color:var(--ac2)}
   <a href="{{ '/' | relative_url }}">The Operating Review</a> ·
   <a href="{{ '/order/' | relative_url }}">Ordering</a> ·
   <a href="{{ '/terms/' | relative_url }}">Ordering terms</a>
-</footer>
+<p><a href="https://www.wirewalk.com/privacy/#traffic">Traffic privacy</a></p></footer>
 </div>
 </body></html>
